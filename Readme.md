@@ -15,5 +15,7 @@ Use the file preprocess_json to convert the json files to a dataframe with Embed
 
 Read the joblib file and load it into the memory. Then create a relevant prompt as per the user query and feed it to the LLM
 
-## Note - I not upload viode instead of that i directly provide MP3 files 
+## Note 
+
+ This project uses MP3 audio files as input instead of full video files to optimize performance and reduce computational overhead. Converting videos to audio can be resource-intensive and requires higher processing power and storage, so working directly with audio files ensures faster and more efficient execution. Additionally, certain API-based processing steps may incur costs; to minimize expenses, pre-converted MP3 files are used directly, streamlining the workflow while maintaining the core functionality of the system.
 
